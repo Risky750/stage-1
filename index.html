@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main>
+    <article data-testid="test-profile-card">
+      <header>
+        <figure>
+          <img
+            data-testid="test-user-avatar"
+            src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face"
+            alt="Profile picture of John Doe, a software developer"
+            width="150"
+            height="150"
+          />
+          <figcaption>Profile Photo</figcaption>
+        </figure>
+
+        <div class="user-info">
+          <h1 data-testid="test-user-name">John Doe</h1>
+          <p data-testid="test-user-bio">
+            Passionate software developer with 5+ years of experience in web development.
+            Love creating accessible and user-friendly applications.
+          </p>
+          <time data-testid="test-user-time" aria-live="polite" aria-label="Current time in milliseconds">
+            1713200000000
+          </time>
+        </div>
+      </header>
+
+      <nav aria-label="Social media links">
+        <ul data-testid="test-user-social-links">
+          <li>
+            <a
+              href="https://twitter.com/johndoe"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-twitter"
+              aria-label="Follow John Doe on Twitter (opens in new tab)"
+            >
+              Twitter
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/johndoe"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-github"
+              aria-label="View John Doe's GitHub profile (opens in new tab)"
+            >
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://linkedin.com/in/johndoe"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-linkedin"
+              aria-label="Connect with John Doe on LinkedIn (opens in new tab)"
+            >
+              LinkedIn
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <section aria-labelledby="hobbies-heading">
+        <h2 id="hobbies-heading">Hobbies</h2>
+        <ul data-testid="test-user-hobbies">
+          <li>Reading technical books</li>
+          <li>Hiking and outdoor activities</li>
+          <li>Playing guitar</li>
+          <li>Photography</li>
+          <li>Cooking new recipes</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="dislikes-heading">
+        <h2 id="dislikes-heading">Dislikes</h2>
+        <ul data-testid="test-user-dislikes">
+          <li>Long meetings</li>
+          <li>Code without tests</li>
+          <li>Spam emails</li>
+          <li>Traffic jams</li>
+          <li>Raw onions</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
